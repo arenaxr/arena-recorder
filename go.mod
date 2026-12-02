@@ -3,7 +3,7 @@ module github.com/arenaxr/arena-recorder
 go 1.26.0
 
 require (
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/golang-jwt/jwt/v4 v4.5.2
 )
 
